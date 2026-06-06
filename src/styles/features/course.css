@@ -1,0 +1,17 @@
+.course-hero {
+  padding: 80px;
+  color: white;
+}
+
+.topic-item {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+@media (max-width: 700px) {
+  .course-hero { padding: 32px; }
+  .course-hero h1 { font-size: 28px; line-height: 1.05; }
+  .course-hero .hero-content { padding: 0; }
+  .topic-item { padding: 12px; }
+}

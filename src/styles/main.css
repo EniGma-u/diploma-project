@@ -1,0 +1,14 @@
+@import './core/tokens.css';
+@import './core/base.css';
+
+@import './ui/buttons.css';
+@import './ui/inputs.css';
+@import './ui/modal.css';
+
+@import './layout/navbar.css';
+@import './layout/hero.css';
+@import './layout/footer.css';
+
+@import './features/dashboard.css';
+@import './features/admin.css';
+@import './features/course.css';

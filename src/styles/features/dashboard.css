@@ -1,0 +1,14 @@
+.db-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.db-course-card {
+  background: var(--bg-surface);
+  border-radius: 20px;
+  border: 1px solid var(--border);
+}
+
+.db-course-card:hover {
+  border-color: var(--accent);
+}

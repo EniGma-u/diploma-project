@@ -1,0 +1,36 @@
+.ui-btn-primary {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.ui-btn-primary:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+.ui-btn-secondary {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+.ui-btn-text {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.ui-btn-danger-outline {
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: var(--color-danger);
+  background: transparent;
+}

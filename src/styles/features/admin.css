@@ -1,0 +1,14 @@
+.ap-container {
+  background: var(--bg-base);
+  min-height: 100vh;
+}
+
+.ap-sidebar {
+  background: var(--bg-surface);
+  border-radius: 20px;
+}
+
+.ap-topic-item.active {
+  background: var(--accent);
+  color: #fff;
+}

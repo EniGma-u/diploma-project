@@ -1,0 +1,22 @@
+.app-hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--hero-gradient);
+}
+
+.app-hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 900;
+}
+
+.hero-subtitle {
+  color: var(--text-muted);
+}

@@ -1,0 +1,42 @@
+.app-navbar {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+}
+
+.app-nav-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.app-nav-link {
+  color: var(--text-muted);
+}
+
+.app-nav-link:hover {
+  color: var(--accent);
+}
+
+/* XP блок (оставлена ОДНА версия) */
+.nav-xp-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nav-xp-bar {
+  height: 6px;
+  background: var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.nav-xp-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+}

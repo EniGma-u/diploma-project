@@ -1,0 +1,12 @@
+.ui-input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-base);
+  color: var(--text-main);
+}
+
+.ui-input:focus {
+  border-color: var(--accent);
+}
