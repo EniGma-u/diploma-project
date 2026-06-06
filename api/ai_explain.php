@@ -11,7 +11,7 @@ if (empty($errors)) {
     echo json_encode(["explanation" => "Ошибок не найдено! Ты молодец."]);
     exit;
 }
-$apiKey = "AIzaSyBtkss6VAM_mlodcIImynfl9K8jpjZQV3c";
+$apiKey = "Ваш_API";
 $url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=" . $apiKey;
 
 $promptText = "Проанализируй ошибки пользователя в тесте и кратко объясни правильные ответы.\n\n";
