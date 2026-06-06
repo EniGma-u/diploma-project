@@ -7,7 +7,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') exit;
 $rawInput = file_get_contents('php://input');
 $inputData = json_decode($rawInput, true);
 $userPrompt = $inputData['prompt'] ?? 'Общие вопросы по IT';
-$apiKey = "AIzaSyBtkss6VAM_mlodcIImynfl9K8jpjZQV3c";
+$apiKey = "Ваш_API";
 $url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=" . $apiKey;
 $schema = [
     "type" => "object",
