@@ -1,18 +1,4 @@
 # webtest-client
-
-This template should help get you started developing with Vue 3 in Vite.
-
-## Recommended IDE Setup
-
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
 npm install
 ## Быстрый и понятный Quickstart (Windows + Laragon)
 Ниже — минимально необходимые шаги, чтобы запустить проект локально и быстро проверить функциональность.
@@ -121,35 +107,22 @@ npm run dev
 - Проверьте в браузере `http://localhost/webtest/api/get_courses.php` — должен вернуться JSON (даже если пустой массив).
 
 8) Создайте администратора
-
 - Зарегистрируйте аккаунт через UI, затем в базе данных выполните:
-
 ```sql
 UPDATE users SET role = 'admin' WHERE username = 'ваш_логин';
 ```
-
 9) Быстрая проверка работы теста
-
 - Создайте курс и тему через админку или напрямую через SQL, затем добавьте пару вопросов.
 - Зайдите в `Dashboard` → откройте курс → запустите тест.
-
 ## Простые решения проблем
 - CORS: если API отвечает с ошибкой CORS — проверьте заголовки в PHP-файлах (в проекте они уже добавлены в большинстве скриптов).
 - Неправильные пути API: проверьте, чтобы `http://localhost/webtest/api/` соответствовал реальному пути на вашем локальном сервере.
 - PHP-ошибки: включите лог ошибок или посмотрите лог Apache/Nginx.
-
 ## Развертывание в продакшн (кратко)
-
 - Соберите фронтенд: `npm run build`.
 - Разместите `dist/` на веб-сервере (nginx/apache) и настройте сервер так, чтобы `api/` php-скрипты исполнялись PHP-интерпретатором.
 - Обязательно вынесите все секреты (API-ключи, пароли) в защищённое хранилище или переменные окружения.
 
-## Что ещё я могу сделать
-- Создать SQL-дамп с тестовыми данными
-- Добавить Postman-коллекцию для всех API
-- Вынести конфиги (API-ключи) в `.env` и добавить примеры файлов
-
-Если хотите — сделаю любое из перечисленного. 
 
 ### Compile and Hot-Reload for Development
 
